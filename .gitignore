@@ -25,3 +25,6 @@ Thumbs.db  # Windows
 # Временный файл из задания
 tmp_data.txt
 EOF
+
+# .env
+.env
